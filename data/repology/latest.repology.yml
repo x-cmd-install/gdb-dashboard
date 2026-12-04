@@ -1,103 +1,3 @@
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.5
-  origversion: 0.17.5-1
-  status: newest
-  summary: Modular visual interface for GDB in Python
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.5
-  origversion: 0.17.5-1
-  status: newest
-  summary: Modular visual interface for GDB in Python
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard-doc
-  visiblename: gdb-dashboard-doc
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python (documentation)
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard-doc
-  visiblename: gdb-dashboard-doc
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python (documentation)
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: gdb-dashboard
-  binname: gdb-dashboard-doc
-  visiblename: gdb-dashboard-doc
-  version: 0.17.4
-  origversion: 0.17.4-r1
-  status: outdated
-  summary: Modular visual interface for GDB in Python (documentation)
-  maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: gdb-dashboard
@@ -107,6 +7,84 @@
   origversion: 0.17.5-1
   status: newest
   summary: Modular visual interface for GDB in Python
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard-doc
+  visiblename: gdb-dashboard-doc
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python (documentation)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard-doc
+  visiblename: gdb-dashboard-doc
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python (documentation)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: gdb-dashboard
+  binname: gdb-dashboard-doc
+  visiblename: gdb-dashboard-doc
+  version: 0.17.4
+  origversion: 0.17.4-r1
+  status: outdated
+  summary: Modular visual interface for GDB in Python (documentation)
+  maintainers:
+    - qaq@qaq.land
   licenses:
     - MIT
 - repo: aur
@@ -240,12 +218,45 @@
   summary: Modular visual interface for GDB in Python
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: gdb-dashboard
+  binname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.5
+  origversion: 0.17.5-1
+  status: newest
+  summary: Modular visual interface for GDB in Python
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gdb-dashboard
+  binname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.5
+  origversion: 0.17.5-1
+  status: newest
+  summary: Modular visual interface for GDB in Python
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: gdb-dashboard
   visiblename: gdb-dashboard
   version: 0.17.4
   origversion: null
   status: outdated
+  summary: Modular visual interface for GDB in Python
+  maintainers:
+    - ethan@ethancedwards.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: gdb-dashboard
+  visiblename: gdb-dashboard
+  version: 0.17.5
+  origversion: null
+  status: newest
   summary: Modular visual interface for GDB in Python
   maintainers:
     - ethan@ethancedwards.com
@@ -260,17 +271,6 @@
   summary: Modular visual interface for GDB in Python
   maintainers:
     - ethan@ethancedwards.com
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: gdb-dashboard
-  binname: gdb-dashboard
-  visiblename: gdb-dashboard
-  version: 0.17.5
-  origversion: 0.17.5-1
-  status: newest
-  summary: Modular visual interface for GDB in Python
   licenses:
     - MIT
 - repo: slackbuilds
