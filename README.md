@@ -46,16 +46,6 @@ Lowest-scoring checks:
 | 360d | 2025-12-09 | 0 | 0 | 0 | 2 | 2 | 1 |
 | last720d | 2024-12-14 | 0 | 1 | 0 | 11 | 3 | 6 |
 
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/gdb-dashboard). **8** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.17.5` | ✅ latest |
-| Nix unstable | `0.17.5` | ✅ latest |
-| Alpine edge | `0.17.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gdb-dashboard lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gdb-dashboard` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -65,4 +55,4 @@ Install metadata for gdb-dashboard lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:02:38Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:18:11Z._
