@@ -309,3 +309,15 @@
     - list+sbo@vahedi.org
   categories:
     - development
+- repo: vaur
+  srcname: gdb-dashboard-git
+  binname: gdb-dashboard-git
+  visiblename: gdb-dashboard-git
+  version: 0.0.1.149.7612d7f
+  origversion: 0.0.1.149.7612d7f-1
+  status: rolling
+  summary: Modular visual interface for GDB in Python
+  maintainers:
+    - anthraxx@aur
+  licenses:
+    - MIT
